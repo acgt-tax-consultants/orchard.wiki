@@ -1,1 +1,1 @@
-Guide to Replacing Modules
+step by step guide users can follow to replace modules
