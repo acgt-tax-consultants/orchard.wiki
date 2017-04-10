@@ -9,5 +9,5 @@
     * Installation
     * Config File set up
     * Branching
-    * Module Replacement
+    * [Module Replacement](https://github.com/acgt-tax-consultants/orchard/wiki/Module-Replacement)
     * Running your pipeline
