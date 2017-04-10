@@ -1,5 +1,5 @@
 * [Home](https://github.com/acgt-tax-consultants/orchard/wiki)
-* Getting Started
+* [Getting Started](https://github.com/acgt-tax-consultants/orchard/wiki/Getting-Started)
 * How it Works
     * Driver
     * Config File Generator
