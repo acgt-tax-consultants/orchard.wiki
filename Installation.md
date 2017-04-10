@@ -1,1 +1,1 @@
-Installation Guide for Orchard
+step by step installation guide for users to follow
