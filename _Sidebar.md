@@ -1,1 +1,13 @@
-Home
+* Home
+* Getting Started
+* How it Works
+    * Driver
+    * Config File Generator
+    * Branching Module
+    * Luigi File Generator
+* How to Use
+    * Installation
+    * Config File set up
+    * Branching
+    * Module Replacement
+    * Running your pipeline
