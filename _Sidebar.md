@@ -1,13 +1,13 @@
 * [Home](https://github.com/acgt-tax-consultants/orchard/wiki)
 * [Getting Started](https://github.com/acgt-tax-consultants/orchard/wiki/Getting-Started)
 * [How it Works](https://github.com/acgt-tax-consultants/orchard/wiki/How-it-Works)
-    * Driver
-    * Config File Generator
-    * Branching Module
-    * Luigi File Generator
+    * [Driver](https://github.com/acgt-tax-consultants/orchard/wiki/Driver)
+    * [Config File Generator](https://github.com/acgt-tax-consultants/orchard/wiki/Config-File-Generator)
+    * [Branching Module](https://github.com/acgt-tax-consultants/orchard/wiki/Branching-Module)
+    * [Luigi File Generator](https://github.com/acgt-tax-consultants/orchard/wiki/Luigi-File-Generator)
 * How to Use
-    * Installation
-    * Config File set up
-    * Branching
+    * [Installation](https://github.com/acgt-tax-consultants/orchard/wiki/Installation)
+    * [Config File set up](https://github.com/acgt-tax-consultants/orchard/wiki/Config-File-Set-Up)
+    * [Branching Guide](https://github.com/acgt-tax-consultants/orchard/wiki/Branching-Guide)
     * [Module Replacement](https://github.com/acgt-tax-consultants/orchard/wiki/Module-Replacement)
-    * Running your pipeline
+    * [Running the pipeline](https://github.com/acgt-tax-consultants/orchard/wiki/Running-the-Pipeline)
