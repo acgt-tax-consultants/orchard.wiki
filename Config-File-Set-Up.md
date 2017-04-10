@@ -1,0 +1,1 @@
+step by step guide users can follow to set up a config file
