@@ -3,7 +3,7 @@ Orchard is a Luigi pipeline generation and management tool. It allows a user to 
 
 
 ## Configuration Files
-The user deals with two configuration files that we call the **link file** and the **configuration file**, respectively.
+The user deals with two configuration files that we call the [link file](https://github.com/acgt-tax-consultants/orchard/blob/master/orchard/tests/data/link.yaml) and the [configuration file](https://github.com/acgt-tax-consultants/orchard/blob/master/orchard/tests/data/config.yaml), respectively.
 
 You can find out more here: [Configuration File Set-Up](https://github.com/acgt-tax-consultants/orchard/wiki/Config-File-Set-Up)
 
