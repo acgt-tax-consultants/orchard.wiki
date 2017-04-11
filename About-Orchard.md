@@ -11,5 +11,5 @@ You can find out more here: [Configuration File Set-Up](https://github.com/acgt-
 ## Orchard Components
 There are two applications in the Orchard software package tools. The first is called the **Configuration File Generator Tool** and the other is called the **Pipeline Driver Tool**.
 
-* [The Configuration File Generator Tool](https://github.com/acgt-tax-consultants/orchard/wiki/Config-File-Generator-Tool)
+* [The Configuration File Generator Tool](https://github.com/acgt-tax-consultants/orchard/wiki/The-Configuration-File-Generator-Tool)
 * [The Pipeline Driver Tool](https://github.com/acgt-tax-consultants/orchard/wiki/The-Pipeline-Driver-Tool)
