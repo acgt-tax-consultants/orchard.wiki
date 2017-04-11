@@ -2,9 +2,10 @@
 * [About Orchard](https://github.com/acgt-tax-consultants/orchard/wiki/About-Orchard)
 * [Intro to Luigi](https://github.com/acgt-tax-consultants/orchard/wiki/Intro-to-Luigi)
 * [How it Works](https://github.com/acgt-tax-consultants/orchard/wiki/How-it-Works)
-    * [Driver](https://github.com/acgt-tax-consultants/orchard/wiki/Driver)
     * [Config File Generator](https://github.com/acgt-tax-consultants/orchard/wiki/Config-File-Generator)
-    * [Branching Module](https://github.com/acgt-tax-consultants/orchard/wiki/Branching-Module)
+    * [Driver](https://github.com/acgt-tax-consultants/orchard/wiki/Driver)
+    * [Configuration File Reader](https://github.com/acgt-tax-consultants/orchard/wiki/Driver)
+    * [Branch Mangager](https://github.com/acgt-tax-consultants/orchard/wiki/Branch-Manager)
     * [Luigi File Generator](https://github.com/acgt-tax-consultants/orchard/wiki/Luigi-File-Generator)
 * How to Use
     * [Installation](https://github.com/acgt-tax-consultants/orchard/wiki/Installation)
