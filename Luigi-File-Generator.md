@@ -1,3 +1,1 @@
-Explain how the Luigi File Generator works
-
-TODO Chris
+The Luigi File Generator is the component that handles the actual generation of a Luigi File. It uses the original link file data structure and the configuration file data structure created from the Branch Manager. This Luigi file is now ready to be kicked off by the driver to execute the pipeline.
