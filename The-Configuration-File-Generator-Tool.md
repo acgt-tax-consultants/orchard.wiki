@@ -7,4 +7,4 @@ The Configuration File Generator tool handles the generation of a valid configur
 * Output:
    * None
 * Generates
-   * Valid Configuration File
+   * Configuration File
