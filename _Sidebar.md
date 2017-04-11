@@ -1,7 +1,7 @@
 * [Home](https://github.com/acgt-tax-consultants/orchard/wiki)
 * [About Orchard](https://github.com/acgt-tax-consultants/orchard/wiki/About-Orchard)
 * [Intro to Luigi](https://github.com/acgt-tax-consultants/orchard/wiki/Intro-to-Luigi)
-* [Configuration File Generator Tool](https://github.com/acgt-tax-consultants/orchard/wiki/Config-File-Generator-Tool)
+* [Configuration File Generator Tool](https://github.com/acgt-tax-consultants/orchard/wiki/The-Configuration-File-Generator-Tool)
 * [The Pipeline Driver Tool](https://github.com/acgt-tax-consultants/orchard/wiki/The-Pipeline-Driver-Tool)
     * [Driver](https://github.com/acgt-tax-consultants/orchard/wiki/Driver)
     * [Configuration File Reader](https://github.com/acgt-tax-consultants/orchard/wiki/Configuration-File-Reader)
