@@ -8,7 +8,7 @@ The user deals with two configuration files that we call the [link file](https:/
 You can find out more here: [Configuration File Set-Up](https://github.com/acgt-tax-consultants/orchard/wiki/Config-File-Set-Up)
 
 
-## Orchard Components
+## Orchard Tools
 There are two applications in the Orchard software package tools:
 
 * [The Configuration File Generator Tool](https://github.com/acgt-tax-consultants/orchard/wiki/The-Configuration-File-Generator-Tool)
