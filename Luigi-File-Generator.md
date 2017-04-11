@@ -7,3 +7,5 @@ The Luigi File Generator is the component that handles the actual generation of 
    * Updated Configuration File Data Structure
 * Output:
    * Luigi File Path
+* Generates
+   * Luigi File
