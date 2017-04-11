@@ -9,10 +9,10 @@ You can find out more here: [Configuration File Set-Up](https://github.com/acgt-
 
 
 ## Orchard Components
-There are two applications in the Orchard software package. The first is called the **Configuration File Generator** and the other is the **Pipeline Driver**.
+There are two applications in the Orchard software package tools. The first is called the **Configuration File Generator Tool** and the other is called the **Pipeline Driver Tool**.
 
-* [The Configuration File Generator](https://github.com/acgt-tax-consultants/orchard/wiki/Config-File-Generator)
-* [The Pipeline Driver](https://github.com/acgt-tax-consultants/orchard/wiki/Driver)
+* [The Configuration File Generator Tool](https://github.com/acgt-tax-consultants/orchard/wiki/Config-File-Generator-Tool)
+* [The Pipeline Driver Tool](https://github.com/acgt-tax-consultants/orchard/wiki/Pipeline-Driver-Tool)
 
 ### Pipeline Driver
 There are four main software components to Orchard: the **Driver**, the **Configuration File Reader**, the **Branch Manager**, and the **Luigi File Generator**.
