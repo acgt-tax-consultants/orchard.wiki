@@ -9,7 +9,7 @@ You can find out more here: [Configuration File Set-Up](https://github.com/acgt-
 
 
 ## Orchard Tools
-There are two applications in the Orchard software package:
+There are two tools in the Orchard software package:
 
 * [The Configuration File Generator Tool](https://github.com/acgt-tax-consultants/orchard/wiki/The-Configuration-File-Generator-Tool)
 * [The Pipeline Driver Tool](https://github.com/acgt-tax-consultants/orchard/wiki/The-Pipeline-Driver-Tool)
