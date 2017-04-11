@@ -19,7 +19,7 @@ There are two applications in the Orchard software package. The first is called 
 
 
 ### Configuration File Generator
-* There is only one main component to the Configuration File Generator. It is the component that handles the generation of a valid configuration file from an input link file. A user who has correctly created a link file can use this tool to generate a configuration file. They will then use fill out that configuration file and then run 
+* There is only one main component to the Configuration File Generator. It is the component that handles the generation of a valid configuration file from an input link file. A user who has correctly created a link file can use this tool to generate a configuration file. They will then fill out the values for their arguments in this file.
 
 
 ### Pipeline Driver
