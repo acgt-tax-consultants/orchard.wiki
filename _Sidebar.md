@@ -4,7 +4,7 @@
 * [How it Works](https://github.com/acgt-tax-consultants/orchard/wiki/How-it-Works)
     * [Config File Generator](https://github.com/acgt-tax-consultants/orchard/wiki/Config-File-Generator)
     * [Driver](https://github.com/acgt-tax-consultants/orchard/wiki/Driver)
-    * [Configuration File Reader](https://github.com/acgt-tax-consultants/orchard/wiki/Driver)
+    * [Configuration File Reader](https://github.com/acgt-tax-consultants/orchard/wiki/Configuration-File-Reader)
     * [Branch Mangager](https://github.com/acgt-tax-consultants/orchard/wiki/Branch-Manager)
     * [Luigi File Generator](https://github.com/acgt-tax-consultants/orchard/wiki/Luigi-File-Generator)
 * How to Use
