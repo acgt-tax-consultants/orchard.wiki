@@ -5,5 +5,5 @@ As it sounds, this is the component that is in control of The Pipeline Driver To
 * Input Arguments:
    * Link File Path
    * Configuration File Path
-* Output Arguments:
+* Output:
    * None
