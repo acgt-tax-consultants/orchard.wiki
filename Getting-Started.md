@@ -1,1 +1,2 @@
-Getting Started
+About Orchard
+Orchard is a Luigi pipeline generation and management tool. It allows a user to create complex pipelines by using our configuration files. This helps keep teams from needing to learn how Luigi works because our Orchard does the complicated pipeline duties for them.
