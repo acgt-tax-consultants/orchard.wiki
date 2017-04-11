@@ -1,5 +1,6 @@
 * [Home](https://github.com/acgt-tax-consultants/orchard/wiki)
-* [Getting Started](https://github.com/acgt-tax-consultants/orchard/wiki/Getting-Started)
+* [About Orchard](https://github.com/acgt-tax-consultants/orchard/wiki/About-Orchard)
+* [Intro to Luigi](https://github.com/acgt-tax-consultants/orchard/wiki/Intro-to-Luigi)
 * [How it Works](https://github.com/acgt-tax-consultants/orchard/wiki/How-it-Works)
     * [Driver](https://github.com/acgt-tax-consultants/orchard/wiki/Driver)
     * [Config File Generator](https://github.com/acgt-tax-consultants/orchard/wiki/Config-File-Generator)
