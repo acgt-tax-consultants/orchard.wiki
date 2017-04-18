@@ -20,5 +20,7 @@ Fill in the configuration file that was generated using the first infile as
 
 $ orchard build link.yaml config.yaml
 
-$ orchard launch test.py ModuleThree  // This will eventually not be necessary
+(This will eventually not be necessary)
+
+$ orchard launch test.py ModuleThree
 
