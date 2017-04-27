@@ -12,9 +12,7 @@
 
 Our example modules just write text to a file, we will pass the output from each module on as the input for the next module.  We will use simple integers for the digit argument.  Here is what it should look like: 
 
-INSERT IMAGE 1
-
-
+![](https://github.com/acgt-tax-consultants/orchard/blob/master/images/tutorial_1.png)
 
 Save config.yaml.
 
