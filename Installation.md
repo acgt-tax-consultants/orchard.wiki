@@ -5,7 +5,7 @@ $ pip install nau-orchard
 
 **OR**
 
-$ git clone https://github.com/(your_username)/orchard.git
+$ git clone https://github.com/acgt-tax-consultants/orchard.git
 
 $ cd orchard
 
