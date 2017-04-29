@@ -28,14 +28,33 @@ Our example modules just write text to a file, we will pass the output from each
 
 Save config.yaml.
 
-7. Now we will run orchard build to validate our config file and get ready to run, 'orchard build link.yaml config.yaml'.  This will generate our first branch, there should be a '1' folder inside example now.  It will also generate our Luigi file, there should be a file named 'test.py' inside example now.
+7. Now we will run orchard build to validate our config file and get ready to run.
+```bash
+orchard build link.yaml config.yaml
+```
+This will generate our first branch, there should be a '1' folder inside example now.  It will also generate our Luigi file, there should be a file named 'test.py' inside example now.
 
-8. In order to run orchard, the Luigi Daemon must be running.  Open a new terminal window and run the Luigi Daemon, 'luigid'.  Keep luigid running for the rest of this tutorial.
+8. In order to run orchard, the Luigi Daemon must be running.  Open a new terminal window and run the Luigi Daemon.
+```bash
+luigid
+```
+Keep luigid running for the rest of this tutorial.
 
-9. Go back to the terminal window in the example folder, and run orchard, 'orchard launch test.py ModuleThree'.  
+9. Go back to the terminal window in the example folder, and run orchard.
+```bash
+orchard launch test.py ModuleThree
+``` 
 We just successfully ran our example orchard pipeline.  You can see the outputs from each module are now in the 1 folder.  
 
-10. Now we will branch the pipeline.  Open up config.yaml in your text editor again.  We will branch on ModuleTwo.  Change the 'digit' argument in ModuleTwo from 2 to 20 and save config.yaml.  Now we need to build orchard again, 'orchard build link.yaml config.yaml'.  Since this is a new branch, the next branch folder is created, '2'.  Next, run orchard again 'orchard launch test.py ModuleThree'.  You can see the outputs from our new successful branch run in the 2 folder.  You can see the output from ModuleOne, 'b.txt', is symlinked to the output from the previous branch and was not regenerated. You can also see in the Luigi summary that ModuleOne was not executed. 
+10. Now we will branch the pipeline.  Open up config.yaml in your text editor again.  We will branch on ModuleTwo.  Change the 'digit' argument in ModuleTwo from 2 to 20 and save config.yaml.  Now we need to build orchard again.
+```bash
+orchard build link.yaml config.yaml
+```
+Since this is a new branch, the next branch folder is created, '2'.  Next, run orchard again.
+```bash
+orchard launch test.py ModuleThree
+```
+You can see the outputs from our new successful branch run in the 2 folder.  You can see the output from ModuleOne, 'b.txt', is symlinked to the output from the previous branch and was not regenerated. You can also see in the Luigi summary that ModuleOne was not executed. 
 
 ![](https://github.com/acgt-tax-consultants/orchard/blob/master/images/tutorial_2.png)
 
