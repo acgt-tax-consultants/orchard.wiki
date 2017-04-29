@@ -1,6 +1,9 @@
 1. Clone this repository 'git clone https://github.com/acgt-tax-consultants/orchard.git'.
 
-2. Move into the newly created orchard folder. '''bashcd orchard'''
+2. Move into the newly created orchard folder. 
+'''bash
+cd orchard
+'''
 
 3. Install all the required dependancies, 'pip install -e .'.
 
