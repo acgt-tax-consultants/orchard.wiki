@@ -7,7 +7,7 @@ $ cd orchard
 
 3. Install all the required dependancies.
 ```bash
-$ pip install -e
+$ pip install -e .
 ```
 
 4. Move into the folder with the example pipeline, 
