@@ -17,46 +17,46 @@ Examples of these two files:
 All of the information described below is in the context of the example link file above. You can use that file as reference as you continue down through this guide.
 
 To create a link file you must add a header to the file as follows. This contains housekeeping information that is helpful to the user to know version numbers of the pipeline represented by the link file.
-
-**config:**
-
-  **pipeline_api_version: 1**
-
-  **luigi_scheduler_ip: 127.0.0.1**
-
-  **luigi_scheduler_port: 8082**
+```
+config:
+  pipeline_api_version: 1
+  luigi_scheduler_ip: 127.0.0.1
+  luigi_scheduler_port: 8082
+```
 
 Next comes the actual representation of the pipeline in the link file. This, again, is in YAML format, so you may want to familiarize yourself with it before continuing.
 
 The first step is to include your modules names. They are contained within the 'modules' section. an example is:
 
-**modules:**
-
-**- name: ModuleOne**
+```
+modules:  
+  - name: ModuleOne
+```
 
 The dash ('-') in front of name means that it is a list element in the yaml data type. In this case it means that the module will contain all of the information deeper in the data structure.
 
 Dependencies between modules is represented by a 'dependencies:' section. Each module should be dependent on another, excluding a few modules, namely, the first in the pipeline. There may be several 'firsts' depending on your specific pipeline. Modules that don't have dependencies will simply not include the dependency section in their modules. The name of the dependency is the name of the module, not the executable path of the module. The dependency section can be added as follows:
 
-**dependencies:**
-
-    **- ModuleOne**
+```
+dependencies:
+    - ModuleOne
+```
 
 The name of the module is arbitrary because there is an element that contains the executable path of the module. You can add this path by using:
 
-**executable_path: module1**
+```
+executable_path: module1
+```
 
 The next step is to add arguments. Arguments is its own subsection of the file with each argument in the section delineated by a 'name' like so:
 
-**arguments:**
-
-  **- name: infile**
-
-  **- name: outfile**
-
-    **command: --out**
-
-    **is_branch: false**
+```
+arguments:
+  - name: infile
+  - name: outfile
+    command: --out
+    is_branch: false
+```
 
 In the second argument, 'outfile' you can see some extra information. Sometimes arguments may include commandline flags, like in this example, '--out'.
 
@@ -64,35 +64,29 @@ Also, a change in the value of an argument, by default, would result in a branch
 
 Some arguments are exclusive in nature while others are optional. To represent these types of arguments in the link file a user should add either an 'exclusive:' section or 'optionals:' section accordingly. Exclusive means that out of the list of variables that are in the exclusive section, one, and only one should be filled out. Optional, on the other hand, indicates that none or any of the arguments can be filled. Examples of these two are shown here:
 
-**- exclusive:**
+```
+- exclusive:
+    - name: required_exclusive_forward
+      command: --required_exclusive_forward
+      isFlag: true
+```
 
-    - name: required_exclusive_forward**
-
-      **command: --required_exclusive_forward**
-
-      **isFlag: true**
-
-**- optionals:**
-
-  **- name: optional_infile**
-
-    **command: --optin**
+```
+- optionals:
+  - name: optional_infile
+    command: --optin
+```
 
 There are cases when a user might want to implement both of these options together, that a list of variables are both exclusive between each other but also optional. That is, the user does not need to provide an argument to this list, but if they do, one and only one variable should be filled. We handle this situation by nesting the exclusive variable section inside the optional variable section as shown here:
 
-**optionals:**
-
-  **- exclusive:**
-
-    **- name: optional_exclusive_forward**
-
-      **command: --optional_exclusive_forward**
-
-      **isFlag: true**
-
-    **- name: optional_exclusive_reverse**
-
-      **command: --optional_exclusive_reverse**
-
-      **isFlag: true**
+```
+optionals:
+  - exclusive:
+    - name: optional_exclusive_forward
+      command: --optional_exclusive_forward
+      isFlag: true
+    - name: optional_exclusive_reverse
+      command: --optional_exclusive_reverse
+      isFlag: true
+```
 
