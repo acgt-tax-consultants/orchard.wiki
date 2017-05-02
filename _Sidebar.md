@@ -10,7 +10,7 @@
       * [Luigi File Generator](https://github.com/acgt-tax-consultants/orchard/wiki/Luigi-File-Generator)
 * How to Use
     * [Installation](https://github.com/acgt-tax-consultants/orchard/wiki/Installation)
-    * [Config File set up](https://github.com/acgt-tax-consultants/orchard/wiki/Config-File-Set-Up)
+    * [Configuration File set up](https://github.com/acgt-tax-consultants/orchard/wiki/Config-File-Set-Up)
     * [How to Run Orchard](https://github.com/acgt-tax-consultants/orchard/wiki/How-to-Run-Orchard)
     * [Running the pipeline](https://github.com/acgt-tax-consultants/orchard/wiki/Running-the-Pipeline)
 * [Running the Example Pipeline](https://github.com/acgt-tax-consultants/orchard/wiki/Running-the-example-pipelne)
