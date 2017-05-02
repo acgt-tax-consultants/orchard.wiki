@@ -13,6 +13,5 @@
     * [Config File set up](https://github.com/acgt-tax-consultants/orchard/wiki/Config-File-Set-Up)
     * [How to Run Orchard](https://github.com/acgt-tax-consultants/orchard/wiki/How-to-Run-Orchard)
     * [Branching Guide](https://github.com/acgt-tax-consultants/orchard/wiki/Branching-Guide)
-    * [Module Replacement](https://github.com/acgt-tax-consultants/orchard/wiki/Module-Replacement)
     * [Running the pipeline](https://github.com/acgt-tax-consultants/orchard/wiki/Running-the-Pipeline)
 * [Running the Example Pipeline](https://github.com/acgt-tax-consultants/orchard/wiki/Running-the-example-pipelne)
