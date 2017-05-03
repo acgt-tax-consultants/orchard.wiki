@@ -46,7 +46,7 @@ setup(
 
 From inside the working Orchard directory:
 
-```
+```bash
 python setup.py sdist upload -r pypi
 ```
 
