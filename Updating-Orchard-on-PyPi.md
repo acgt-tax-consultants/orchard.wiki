@@ -24,6 +24,22 @@ password=your_password
 
 ## 1. Iterate the version number in setup.py
 
+For example:
+```python
+setup(
+    name='nau-orchard',
+    version='0.0.2',
+    description='A pipeline management generation tool',
+```
+Change this to:
+```python
+setup(
+    name='nau-orchard',
+    version='0.0.3',
+    description='A pipeline management generation tool',
+```
+
+
 ## 2. Push changes to Github
 
 ## 3. Push changes to PyPi
