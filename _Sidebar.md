@@ -14,3 +14,4 @@
     * [How to Run Orchard](https://github.com/acgt-tax-consultants/orchard/wiki/How-to-Run-Orchard)
     * [Running the pipeline](https://github.com/acgt-tax-consultants/orchard/wiki/Running-the-Pipeline)
 * [Running the Example Pipeline](https://github.com/acgt-tax-consultants/orchard/wiki/Running-the-example-pipelne)
+* [How to update Orchard on PyPi](https://github.com/acgt-tax-consultants/orchard/wiki/Updating-Orchard-on-PyPi)
