@@ -24,14 +24,14 @@ password=your_password
 
 ## 1. Iterate the version number in setup.py
 
-For example:
+For example change setup.py from:
 ```python
 setup(
     name='nau-orchard',
     version='0.0.2',
     description='A pipeline management generation tool',
 ```
-Change this to:
+To:
 ```python
 setup(
     name='nau-orchard',
