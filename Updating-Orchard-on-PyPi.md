@@ -42,12 +42,14 @@ setup(
 
 ## 2. Push changes to Github
 
+We assume users changing Orchard know how to push changes via git.
+
 ## 3. Push changes to PyPi
 
 From inside the working Orchard directory:
 
 ```bash
-python setup.py sdist upload -r pypi
+$ python setup.py sdist upload -r pypi
 ```
 
 Orchard will now be updated on PyPi.  You can log in and check at https://pypi.python.org/pypi
