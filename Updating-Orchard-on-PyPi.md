@@ -22,11 +22,11 @@ password=your_password
 ```
 
 
-## Iterate the version number in setup.py
+## 1. Iterate the version number in setup.py
 
-## Push changes to Github
+## 2. Push changes to Github
 
-## Push changes to PyPi
+## 3. Push changes to PyPi
 
 From inside the working Orchard directory:
 
@@ -34,3 +34,4 @@ From inside the working Orchard directory:
 python setup.py sdist upload -r pypi
 ```
 
+Orchard will now be updated on PyPi.  You can log in and check at https://pypi.python.org/pypi
