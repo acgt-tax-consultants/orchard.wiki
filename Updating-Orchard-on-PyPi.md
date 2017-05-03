@@ -4,7 +4,7 @@ Your .pypirc file should be located at ```~/.pypirc```
 
 It should looke like this: 
 
-```python
+```bash
 [distutils]
 index-servers =
   pypi
