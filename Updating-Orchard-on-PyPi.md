@@ -21,3 +21,16 @@ username=your_username
 password=your_password
 ```
 
+
+## Iterate the version number in setup.py
+
+## Push changes to Github
+
+## Push changes to PyPi
+
+From inside the working Orchard directory:
+
+```
+python setup.py sdist upload -r pypi
+```
+
