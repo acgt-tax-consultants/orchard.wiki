@@ -56,11 +56,14 @@ arguments:
   - name: outfile
     command: --out
     is_branch: false
+    is_dyn_path: true
 ```
 
 In the second argument, 'outfile' you can see some extra information. Sometimes arguments may include commandline flags, like in this example, '--out'.
 
 Also, a change in the value of an argument, by default, would result in a branch in the pipeline. If a user does not want a variable to specifically result in a branch you can add the 'is_branch: false' command to represent this.
+
+Lastly the 'outfile' that is generated for this particular module is intended to be a file that is used for this specific run of the pipeline (i.e., generated mid-run files, final output files, etc.) and as such is given the 'is_dyn_path: true' command. This notifies the branching system to redirect this output file to a specific branch structure folder instead of placing it into the main workspace folder, ensuring that this file from multiple runs of the pipeline will not conflict with one another.
 
 Some arguments are exclusive in nature while others are optional. To represent these types of arguments in the link file a user should add either an 'exclusive:' section or 'optionals:' section accordingly. Exclusive means that out of the list of variables that are in the exclusive section, one, and only one should be filled out. Optional, on the other hand, indicates that none or any of the arguments can be filled. Examples of these two are shown here:
 
